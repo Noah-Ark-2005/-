@@ -1,0 +1,53 @@
+{
+  "os": "Windows-10-10.0.26100-SP0",
+  "python": "3.11.0",
+  "startedAt": "2025-06-06T16:05:11.712136Z",
+  "args": [
+    "--lora_name",
+    "lora_poem_tang",
+    "--data_path",
+    "D:\\minimind-master\\minimind-master\\dataset\\lora_poem_tang.jsonl",
+    "--learning_rate",
+    "1e-3",
+    "--out_dir",
+    "D:\\minimind-master\\minimind-master\\out",
+    "--epochs",
+    "1",
+    "--use_wandb",
+    "--wandb_project",
+    "chatbot_project"
+  ],
+  "program": "D:\\minimind-master\\minimind-master\\trainer\\train_lora.py",
+  "codePath": "train_lora.py",
+  "root": "D:\\minimind-master\\minimind-master\\trainer",
+  "host": "Angelica",
+  "username": "MR",
+  "executable": "C:\\Users\\MR\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "codePathLocal": "train_lora.py",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "[NVIDIA GeForce RTX 4060 Laptop GPU]",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "808387080192",
+      "used": "134414970880"
+    }
+  },
+  "memory": {
+    "total": "33601966080"
+  },
+  "cpu": {
+    "count": 8,
+    "countLogical": 16
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal": "8585740288",
+      "cudaCores": 3072,
+      "architecture": "Ada"
+    }
+  ],
+  "cudaVersion": "12.3"
+}

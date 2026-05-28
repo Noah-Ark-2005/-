@@ -1,0 +1,27 @@
+2025-06-07 09:38:20,827 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2025-06-07 09:38:20,828 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Configure stats pid to 8368
+2025-06-07 09:38:20,828 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Loading settings from C:\Users\MR\.config\wandb\settings
+2025-06-07 09:38:20,828 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Loading settings from D:\minimind-master\minimind-master\trainer\wandb\settings
+2025-06-07 09:38:20,828 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2025-06-07 09:38:20,828 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2025-06-07 09:38:20,829 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'train_lora.py', 'program_abspath': 'D:\\minimind-master\\minimind-master\\trainer\\train_lora.py', 'program': 'D:\\minimind-master\\minimind-master\\trainer\\train_lora.py'}
+2025-06-07 09:38:20,829 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Applying login settings: {}
+2025-06-07 09:38:20,830 INFO    MainThread:8368 [wandb_setup.py:_flush():79] Applying login settings: {'mode': 'offline'}
+2025-06-07 09:38:20,830 INFO    MainThread:8368 [wandb_init.py:_log_setup():532] Logging user logs to D:\minimind-master\minimind-master\trainer\wandb\offline-run-20250607_093820-kzmog2ti\logs\debug.log
+2025-06-07 09:38:20,831 INFO    MainThread:8368 [wandb_init.py:_log_setup():533] Logging internal logs to D:\minimind-master\minimind-master\trainer\wandb\offline-run-20250607_093820-kzmog2ti\logs\debug-internal.log
+2025-06-07 09:38:20,831 INFO    MainThread:8368 [wandb_init.py:init():617] calling init triggers
+2025-06-07 09:38:20,831 INFO    MainThread:8368 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2025-06-07 09:38:20,831 INFO    MainThread:8368 [wandb_init.py:init():667] starting backend
+2025-06-07 09:38:20,831 INFO    MainThread:8368 [wandb_init.py:init():671] sending inform_init request
+2025-06-07 09:38:20,833 INFO    MainThread:8368 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=spawn, using: spawn
+2025-06-07 09:38:20,834 INFO    MainThread:8368 [wandb_init.py:init():684] backend started and connected
+2025-06-07 09:38:20,841 INFO    MainThread:8368 [wandb_init.py:init():779] updated telemetry
+2025-06-07 09:38:20,841 INFO    MainThread:8368 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2025-06-07 09:38:21,101 INFO    MainThread:8368 [wandb_init.py:init():863] starting run threads in backend
+2025-06-07 09:38:21,359 INFO    MainThread:8368 [wandb_run.py:_console_start():2465] atexit reg
+2025-06-07 09:38:21,359 INFO    MainThread:8368 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2025-06-07 09:38:21,359 INFO    MainThread:8368 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2025-06-07 09:38:21,359 INFO    MainThread:8368 [wandb_run.py:_redirect():2403] Redirects installed.
+2025-06-07 09:38:21,364 INFO    MainThread:8368 [wandb_init.py:init():907] run started, returning control to user process
+2025-06-07 09:39:13,421 WARNING MsgRouterThr:8368 [router.py:message_loop():77] message_loop has been closed

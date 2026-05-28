@@ -1,0 +1,16 @@
+{"time":"2025-06-07T09:40:30.321564+08:00","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2025-06-07T09:40:30.321564+08:00","level":"INFO","msg":"created symlink","path":"D:\\minimind-master\\minimind-master\\trainer\\wandb\\offline-run-20250607_094030-4mwznoch\\logs\\debug-core.log"}
+{"time":"2025-06-07T09:40:30.3381187+08:00","level":"INFO","msg":"created new stream","id":"4mwznoch"}
+{"time":"2025-06-07T09:40:30.3381187+08:00","level":"INFO","msg":"stream: started","id":"4mwznoch"}
+{"time":"2025-06-07T09:40:30.3381187+08:00","level":"INFO","msg":"sender: started","stream_id":{"value":"4mwznoch"}}
+{"time":"2025-06-07T09:40:30.3381187+08:00","level":"INFO","msg":"handler: started","stream_id":{"value":"4mwznoch"}}
+{"time":"2025-06-07T09:40:30.3381187+08:00","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4mwznoch"}}
+{"time":"2025-06-07T09:40:30.3491707+08:00","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2025-06-07T09:40:30.3515969+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-06-07T09:42:31.9182964+08:00","level":"INFO","msg":"stream: closing","id":"4mwznoch"}
+{"time":"2025-06-07T09:42:31.9182964+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-06-07T09:42:31.9299881+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-06-07T09:42:31.9299881+08:00","level":"INFO","msg":"handler: closed","stream_id":{"value":"4mwznoch"}}
+{"time":"2025-06-07T09:42:31.9299881+08:00","level":"INFO","msg":"sender: closed","stream_id":{"value":"4mwznoch"}}
+{"time":"2025-06-07T09:42:31.9299881+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4mwznoch"}}
+{"time":"2025-06-07T09:42:31.9306534+08:00","level":"INFO","msg":"stream: closed","id":"4mwznoch"}

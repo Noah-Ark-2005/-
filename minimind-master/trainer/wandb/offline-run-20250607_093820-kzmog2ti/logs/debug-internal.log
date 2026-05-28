@@ -1,0 +1,16 @@
+{"time":"2025-06-07T09:38:20.8725267+08:00","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2025-06-07T09:38:20.8725267+08:00","level":"INFO","msg":"created symlink","path":"D:\\minimind-master\\minimind-master\\trainer\\wandb\\offline-run-20250607_093820-kzmog2ti\\logs\\debug-core.log"}
+{"time":"2025-06-07T09:38:21.0836986+08:00","level":"INFO","msg":"created new stream","id":"kzmog2ti"}
+{"time":"2025-06-07T09:38:21.0842596+08:00","level":"INFO","msg":"stream: started","id":"kzmog2ti"}
+{"time":"2025-06-07T09:38:21.0848019+08:00","level":"INFO","msg":"sender: started","stream_id":{"value":"kzmog2ti"}}
+{"time":"2025-06-07T09:38:21.0848019+08:00","level":"INFO","msg":"handler: started","stream_id":{"value":"kzmog2ti"}}
+{"time":"2025-06-07T09:38:21.0848019+08:00","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kzmog2ti"}}
+{"time":"2025-06-07T09:38:21.1073392+08:00","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2025-06-07T09:38:21.1122212+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-06-07T09:39:13.4215282+08:00","level":"INFO","msg":"stream: closing","id":"kzmog2ti"}
+{"time":"2025-06-07T09:39:13.4215282+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-06-07T09:39:13.4302507+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-06-07T09:39:13.4302507+08:00","level":"INFO","msg":"handler: closed","stream_id":{"value":"kzmog2ti"}}
+{"time":"2025-06-07T09:39:13.4302507+08:00","level":"INFO","msg":"sender: closed","stream_id":{"value":"kzmog2ti"}}
+{"time":"2025-06-07T09:39:13.4302507+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kzmog2ti"}}
+{"time":"2025-06-07T09:39:13.4308012+08:00","level":"INFO","msg":"stream: closed","id":"kzmog2ti"}

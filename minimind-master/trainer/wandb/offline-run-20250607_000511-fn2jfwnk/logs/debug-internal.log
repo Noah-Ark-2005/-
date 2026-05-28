@@ -1,0 +1,16 @@
+{"time":"2025-06-07T00:05:11.7183694+08:00","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2025-06-07T00:05:11.7183694+08:00","level":"INFO","msg":"created symlink","path":"D:\\minimind-master\\minimind-master\\trainer\\wandb\\offline-run-20250607_000511-fn2jfwnk\\logs\\debug-core.log"}
+{"time":"2025-06-07T00:05:11.8100163+08:00","level":"INFO","msg":"created new stream","id":"fn2jfwnk"}
+{"time":"2025-06-07T00:05:11.8105197+08:00","level":"INFO","msg":"stream: started","id":"fn2jfwnk"}
+{"time":"2025-06-07T00:05:11.8105197+08:00","level":"INFO","msg":"handler: started","stream_id":{"value":"fn2jfwnk"}}
+{"time":"2025-06-07T00:05:11.8105197+08:00","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"fn2jfwnk"}}
+{"time":"2025-06-07T00:05:11.8105197+08:00","level":"INFO","msg":"sender: started","stream_id":{"value":"fn2jfwnk"}}
+{"time":"2025-06-07T00:05:11.8149841+08:00","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2025-06-07T00:05:11.8154884+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-06-07T00:08:13.1869895+08:00","level":"INFO","msg":"stream: closing","id":"fn2jfwnk"}
+{"time":"2025-06-07T00:08:13.1869895+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-06-07T00:08:13.1916102+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-06-07T00:08:13.1921207+08:00","level":"INFO","msg":"handler: closed","stream_id":{"value":"fn2jfwnk"}}
+{"time":"2025-06-07T00:08:13.1921207+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"fn2jfwnk"}}
+{"time":"2025-06-07T00:08:13.1921207+08:00","level":"INFO","msg":"sender: closed","stream_id":{"value":"fn2jfwnk"}}
+{"time":"2025-06-07T00:08:13.1921207+08:00","level":"INFO","msg":"stream: closed","id":"fn2jfwnk"}
